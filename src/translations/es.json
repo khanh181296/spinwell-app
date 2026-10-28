@@ -203,5 +203,58 @@
     "breakfast": "Desayuno",
     "lunch": "Almuerzo",
     "dinner": "Cena"
+  },
+  "wheel": {
+    "title": "Gira y decide 🎡",
+    "new": "Nueva ruleta",
+    "spin": "¡Girar!",
+    "spinning": "Girando…",
+    "result": "La ruleta dice",
+    "eliminate": "Quitar tras cada giro",
+    "eliminateHint": "Cada opción sale una sola vez, como un sorteo",
+    "resetDrawn": "Devolver todas",
+    "edit": "Editar «{{name}}»",
+    "history": "Giros recientes",
+    "clear": "Borrar",
+    "newTitle": "Nueva ruleta",
+    "editTitle": "Editar ruleta",
+    "presetsTitle": "Empieza con una idea",
+    "name": "Nombre de la ruleta",
+    "namePlaceholder": "¿Qué estás decidiendo?",
+    "options": "Opciones ({{count}}/{{max}})",
+    "optionPlaceholder": "Opción {{n}}",
+    "addOption": "Añadir opción",
+    "delete": "Eliminar ruleta",
+    "deleteTitle": "¿Eliminar esta ruleta?",
+    "deleteBody": "Se eliminará «{{name}}» con sus opciones.",
+    "presets": {
+      "yesno": {
+        "name": "Sí o no",
+        "options": ["Sí", "No", "Quizás", "Pregunta otra vez"]
+      },
+      "food": {
+        "name": "Qué comer",
+        "options": ["Tacos", "Pasta", "Pizza", "Sushi", "Hamburguesa", "Ensalada"]
+      },
+      "who": {
+        "name": "Quién va primero",
+        "options": ["Yo", "Tú", "Ellos", "Todos"]
+      },
+      "weekend": {
+        "name": "Plan de fin de semana",
+        "options": [
+          "Cine",
+          "Pícnic",
+          "Quedarse en casa",
+          "Ver a amigos",
+          "Dar un paseo",
+          "Probar un café nuevo"
+        ]
+      },
+      "dice": {
+        "name": "Dado",
+        "options": ["1", "2", "3", "4", "5", "6"]
+      }
+    }
   }
 }

@@ -203,5 +203,58 @@
     "breakfast": "Breakfast",
     "lunch": "Lunch",
     "dinner": "Dinner"
+  },
+  "wheel": {
+    "title": "Spin to decide 🎡",
+    "new": "New wheel",
+    "spin": "Spin!",
+    "spinning": "Spinning…",
+    "result": "The wheel says",
+    "eliminate": "Remove after each spin",
+    "eliminateHint": "Each option comes up once, like drawing names from a hat",
+    "resetDrawn": "Put everything back",
+    "edit": "Edit “{{name}}”",
+    "history": "Recent spins",
+    "clear": "Clear",
+    "newTitle": "New wheel",
+    "editTitle": "Edit wheel",
+    "presetsTitle": "Start from an idea",
+    "name": "Wheel name",
+    "namePlaceholder": "What are you deciding?",
+    "options": "Options ({{count}}/{{max}})",
+    "optionPlaceholder": "Option {{n}}",
+    "addOption": "Add option",
+    "delete": "Delete wheel",
+    "deleteTitle": "Delete this wheel?",
+    "deleteBody": "“{{name}}” and its options will be removed.",
+    "presets": {
+      "yesno": {
+        "name": "Yes or no",
+        "options": ["Yes", "No", "Maybe", "Ask again"]
+      },
+      "food": {
+        "name": "What to eat",
+        "options": ["Noodles", "Rice", "Pizza", "Sushi", "Burger", "Salad"]
+      },
+      "who": {
+        "name": "Who goes first",
+        "options": ["Me", "You", "Them", "Everyone"]
+      },
+      "weekend": {
+        "name": "Weekend plan",
+        "options": [
+          "Movie",
+          "Picnic",
+          "Stay in",
+          "Visit friends",
+          "Go for a walk",
+          "Try a new café"
+        ]
+      },
+      "dice": {
+        "name": "Dice",
+        "options": ["1", "2", "3", "4", "5", "6"]
+      }
+    }
   }
 }

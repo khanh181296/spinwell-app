@@ -203,5 +203,58 @@
     "breakfast": "Bữa sáng",
     "lunch": "Bữa trưa",
     "dinner": "Bữa tối"
+  },
+  "wheel": {
+    "title": "Quay là chốt 🎡",
+    "new": "Vòng mới",
+    "spin": "Quay!",
+    "spinning": "Đang quay…",
+    "result": "Vòng quay chọn",
+    "eliminate": "Loại sau mỗi lần quay",
+    "eliminateHint": "Mỗi lựa chọn chỉ ra một lần, như bốc thăm",
+    "resetDrawn": "Cho tất cả quay lại",
+    "edit": "Sửa “{{name}}”",
+    "history": "Vừa quay",
+    "clear": "Xoá",
+    "newTitle": "Vòng quay mới",
+    "editTitle": "Sửa vòng quay",
+    "presetsTitle": "Bắt đầu từ mẫu",
+    "name": "Tên vòng quay",
+    "namePlaceholder": "Bạn đang phân vân chuyện gì?",
+    "options": "Lựa chọn ({{count}}/{{max}})",
+    "optionPlaceholder": "Lựa chọn {{n}}",
+    "addOption": "Thêm lựa chọn",
+    "delete": "Xoá vòng quay",
+    "deleteTitle": "Xoá vòng quay này?",
+    "deleteBody": "“{{name}}” và các lựa chọn sẽ bị xoá.",
+    "presets": {
+      "yesno": {
+        "name": "Có hay không",
+        "options": ["Có", "Không", "Có thể", "Hỏi lại đi"]
+      },
+      "food": {
+        "name": "Ăn gì",
+        "options": ["Phở", "Cơm tấm", "Bún chả", "Pizza", "Lẩu", "Bánh mì"]
+      },
+      "who": {
+        "name": "Ai trước",
+        "options": ["Mình", "Bạn", "Họ", "Cả nhóm"]
+      },
+      "weekend": {
+        "name": "Cuối tuần làm gì",
+        "options": [
+          "Xem phim",
+          "Đi dã ngoại",
+          "Ở nhà",
+          "Thăm bạn bè",
+          "Đi dạo",
+          "Thử quán cà phê mới"
+        ]
+      },
+      "dice": {
+        "name": "Xúc xắc",
+        "options": ["1", "2", "3", "4", "5", "6"]
+      }
+    }
   }
 }

@@ -202,5 +202,51 @@
     "breakfast": "朝ごはん",
     "lunch": "昼ごはん",
     "dinner": "夜ごはん"
+  },
+  "wheel": {
+    "title": "回して決めよう 🎡",
+    "new": "新しいルーレット",
+    "spin": "回す！",
+    "spinning": "回転中…",
+    "result": "ルーレットの答え",
+    "eliminate": "出た項目を外す",
+    "eliminateHint": "くじ引きのように各項目が一度だけ出ます",
+    "resetDrawn": "すべて戻す",
+    "edit": "「{{name}}」を編集",
+    "history": "最近の結果",
+    "clear": "消去",
+    "newTitle": "新しいルーレット",
+    "editTitle": "ルーレットを編集",
+    "presetsTitle": "アイデアから始める",
+    "name": "ルーレット名",
+    "namePlaceholder": "何を決めますか？",
+    "options": "項目（{{count}}/{{max}}）",
+    "optionPlaceholder": "項目 {{n}}",
+    "addOption": "項目を追加",
+    "delete": "ルーレットを削除",
+    "deleteTitle": "このルーレットを削除しますか？",
+    "deleteBody": "「{{name}}」と項目が削除されます。",
+    "presets": {
+      "yesno": {
+        "name": "はい・いいえ",
+        "options": ["はい", "いいえ", "たぶん", "もう一回"]
+      },
+      "food": {
+        "name": "何食べる",
+        "options": ["ラーメン", "カレー", "寿司", "パスタ", "うどん", "定食"]
+      },
+      "who": {
+        "name": "誰から",
+        "options": ["自分", "あなた", "あの人", "みんな"]
+      },
+      "weekend": {
+        "name": "週末の予定",
+        "options": ["映画", "ピクニック", "家でのんびり", "友達に会う", "散歩", "新しいカフェ"]
+      },
+      "dice": {
+        "name": "サイコロ",
+        "options": ["1", "2", "3", "4", "5", "6"]
+      }
+    }
   }
 }

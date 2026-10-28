@@ -202,5 +202,51 @@
     "breakfast": "아침",
     "lunch": "점심",
     "dinner": "저녁"
+  },
+  "wheel": {
+    "title": "돌려서 결정 🎡",
+    "new": "새 룰렛",
+    "spin": "돌리기!",
+    "spinning": "도는 중…",
+    "result": "룰렛의 선택",
+    "eliminate": "뽑힌 항목 빼기",
+    "eliminateHint": "제비뽑기처럼 각 항목이 한 번씩만 나와요",
+    "resetDrawn": "모두 되돌리기",
+    "edit": "“{{name}}” 편집",
+    "history": "최근 결과",
+    "clear": "지우기",
+    "newTitle": "새 룰렛",
+    "editTitle": "룰렛 편집",
+    "presetsTitle": "아이디어로 시작",
+    "name": "룰렛 이름",
+    "namePlaceholder": "무엇을 정하나요?",
+    "options": "항목 ({{count}}/{{max}})",
+    "optionPlaceholder": "항목 {{n}}",
+    "addOption": "항목 추가",
+    "delete": "룰렛 삭제",
+    "deleteTitle": "이 룰렛을 삭제할까요?",
+    "deleteBody": "“{{name}}”과 항목이 삭제돼요.",
+    "presets": {
+      "yesno": {
+        "name": "예 또는 아니오",
+        "options": ["예", "아니오", "글쎄", "다시 물어봐"]
+      },
+      "food": {
+        "name": "뭐 먹지",
+        "options": ["김치찌개", "비빔밥", "치킨", "피자", "짜장면", "떡볶이"]
+      },
+      "who": {
+        "name": "누가 먼저",
+        "options": ["나", "너", "쟤네", "다 같이"]
+      },
+      "weekend": {
+        "name": "주말 계획",
+        "options": ["영화", "피크닉", "집콕", "친구 만나기", "산책", "새 카페 가기"]
+      },
+      "dice": {
+        "name": "주사위",
+        "options": ["1", "2", "3", "4", "5", "6"]
+      }
+    }
   }
 }

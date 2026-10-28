@@ -202,5 +202,51 @@
     "breakfast": "早餐",
     "lunch": "午餐",
     "dinner": "晚餐"
+  },
+  "wheel": {
+    "title": "转一转来决定 🎡",
+    "new": "新转盘",
+    "spin": "转！",
+    "spinning": "转动中…",
+    "result": "转盘选择了",
+    "eliminate": "每次转完移除",
+    "eliminateHint": "像抽签一样，每个选项只出现一次",
+    "resetDrawn": "全部放回",
+    "edit": "编辑“{{name}}”",
+    "history": "最近结果",
+    "clear": "清除",
+    "newTitle": "新转盘",
+    "editTitle": "编辑转盘",
+    "presetsTitle": "从灵感开始",
+    "name": "转盘名称",
+    "namePlaceholder": "你在纠结什么？",
+    "options": "选项（{{count}}/{{max}}）",
+    "optionPlaceholder": "选项 {{n}}",
+    "addOption": "添加选项",
+    "delete": "删除转盘",
+    "deleteTitle": "删除这个转盘？",
+    "deleteBody": "“{{name}}”及其选项将被删除。",
+    "presets": {
+      "yesno": {
+        "name": "是或否",
+        "options": ["是", "否", "也许", "再问一次"]
+      },
+      "food": {
+        "name": "吃什么",
+        "options": ["面条", "米饭", "火锅", "饺子", "披萨", "麻辣烫"]
+      },
+      "who": {
+        "name": "谁先来",
+        "options": ["我", "你", "他们", "大家"]
+      },
+      "weekend": {
+        "name": "周末干什么",
+        "options": ["看电影", "野餐", "宅家", "见朋友", "散步", "探新咖啡馆"]
+      },
+      "dice": {
+        "name": "骰子",
+        "options": ["1", "2", "3", "4", "5", "6"]
+      }
+    }
   }
 }

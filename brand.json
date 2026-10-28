@@ -1,14 +1,11 @@
 {
-  "name": "Wellbits App",
-  "slug": "wellbits-app",
-  "scheme": "wellbits-app",
-  "package": "com.khanhduc.wellbitsapp",
-  "color": "#FF7E55",
-  "emoji": "✨",
-  "reminderTimes": [
-    "09:00",
-    "20:00"
-  ],
+  "name": "Spinwell",
+  "slug": "spinwell",
+  "scheme": "spinwell",
+  "package": "com.khanhduc.spinwell",
+  "color": "#9B7BF0",
+  "emoji": "🎡",
+  "reminderTimes": ["09:00", "20:00"],
   "tabEmoji": {
     "index": "🏠",
     "settings": "⚙️"
