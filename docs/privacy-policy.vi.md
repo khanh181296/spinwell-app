@@ -8,6 +8,8 @@ _Cập nhật lần cuối: {{DATE}}_
 
 Cài đặt, lịch sử và mọi thứ bạn nhập vào ứng dụng chỉ lưu trên điện thoại. Chúng tôi không có máy chủ nhận những dữ liệu này. Xoá ứng dụng, hoặc bấm **Xoá toàn bộ dữ liệu của tôi** trong Cài đặt, sẽ xoá hết.
 
+Điều này bao gồm danh sách lớp: tên bạn nhập hoặc dán cho lớp, nhóm và điểm của các đội không bao giờ rời khỏi điện thoại, không gửi cho chúng tôi, cho bên quảng cáo hay bên phân tích. Bạn chỉ nên nhập phần tên cần dùng, ví dụ tên gọi hoặc biệt danh.
+
 ## Quảng cáo (Google AdMob)
 
 Bản miễn phí hiển thị quảng cáo của Google AdMob. Để hiển thị và đo lường quảng cáo, Google có thể thu thập mã quảng cáo của thiết bị, vị trí gần đúng từ địa chỉ IP và cách bạn tương tác với quảng cáo.

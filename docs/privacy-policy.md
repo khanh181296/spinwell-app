@@ -8,6 +8,8 @@ _Last updated: {{DATE}}_
 
 Your settings, history and everything you type into the app are stored only on your phone. We do not have servers that receive them. Deleting the app, or tapping **Delete all my data** in Settings, removes them.
 
+This includes class lists: the names you type or paste for your classes, groups and team scores never leave your phone and are not sent to us, to advertisers or to analytics. Please only enter the names you need, such as first names or nicknames.
+
 ## Advertising (Google AdMob)
 
 The free version shows ads from Google AdMob. To show and measure ads, Google may collect your device's advertising ID, approximate location from your IP address, and how you interact with ads.
