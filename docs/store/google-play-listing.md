@@ -14,6 +14,8 @@ Screenshots: `assets/store/screenshots/vi-*.png` for Vietnamese, `en-*.png` for 
 ```
 The little toolbox every teacher reaches for. Call on students fairly, split the class into groups and run a team game with a timer, all from one app.
 
+Use it as a random name picker, random student picker, classroom name generator, team generator, random group maker, classroom timer, countdown timer, scoreboard for class games, or a spin-the-wheel decision maker.
+
 🙋 RANDOM NAME PICKER
 • Names shuffle on screen with a drum roll, then one student is picked
 • "Don't repeat" mode so everyone gets a turn before anyone goes twice
@@ -53,6 +55,8 @@ No account needed. Your class lists stay on your phone.
 
 ```
 Hộp đồ nghề nhỏ mà giáo viên nào cũng cần. Gọi tên công bằng, chia nhóm và tổ chức thi đua có bấm giờ, tất cả trong một app.
+
+Dùng làm app gọi tên ngẫu nhiên, bốc thăm tên học sinh, chia nhóm ngẫu nhiên, chia đội, chia tổ, đồng hồ đếm ngược, bấm giờ trong lớp, bảng điểm thi đua, vòng quay may mắn hay vòng quay quyết định.
 
 🙋 GỌI TÊN NGẪU NHIÊN
 • Tên chạy trên màn hình kèm tiếng trống, rồi dừng ở một bạn
@@ -94,6 +98,8 @@ Không cần tài khoản. Danh sách lớp chỉ lưu trên điện thoại c�
 ```
 La pequeña caja de herramientas que todo docente necesita. Elige alumnos de forma justa, divide la clase en grupos y organiza un juego por equipos con temporizador, todo en una app.
 
+Úsala como selector de nombres al azar, sorteo de alumnos, generador de equipos, creador de grupos aleatorios, temporizador de clase, cuenta atrás, marcador para juegos en el aula o ruleta para decidir.
+
 🙋 ELEGIR NOMBRE AL AZAR
 • Los nombres se barajan en pantalla con redoble de tambor y sale uno
 • Modo "sin repetir" para que todos participen antes de repetir
@@ -133,6 +139,8 @@ Sin cuenta. Tus listas se quedan en tu teléfono.
 
 ```
 선생님에게 꼭 필요한 작은 도구 상자. 공평하게 발표자를 뽑고, 모둠을 나누고, 타이머로 팀 게임까지 한 앱에서.
+
+랜덤 이름 뽑기, 발표자 뽑기, 제비뽑기, 랜덤 팀 나누기, 모둠 편성, 수업 타이머, 카운트다운, 학급 점수판, 돌림판 룰렛으로 사용하세요.
 
 🙋 랜덤 발표자 뽑기
 • 북소리와 함께 이름이 섞이다가 한 명이 뽑혀요
@@ -174,6 +182,8 @@ Sin cuenta. Tus listas se quedan en tu teléfono.
 ```
 先生の毎日に役立つ小さな道具箱。公平に指名して、クラスを班に分けて、タイマー付きのチーム対抗戦まで、ひとつのアプリで。
 
+ランダム指名、名前ルーレット、くじ引き、チーム分け、グループ分け、授業タイマー、カウントダウン、得点板、決めるルーレットとして使えます。
+
 🙋 ランダム指名
 • ドラムロールとともに名前がシャッフルされ、ひとりが選ばれます
 • 「同じ人を指名しない」モードで全員に順番が回ります
@@ -213,6 +223,8 @@ Sin cuenta. Tus listas se quedan en tu teléfono.
 
 ```
 每位老师都用得上的小工具箱。公平点名、给全班分组、用计时器组织小组比赛，一个应用全搞定。
+
+可以用作随机点名器、抽签工具、随机分组、分队工具、课堂计时器、倒计时、课堂计分板和决定转盘。
 
 🙋 随机点名
 • 名字在屏幕上滚动，伴随鼓声，最后停在一位同学
