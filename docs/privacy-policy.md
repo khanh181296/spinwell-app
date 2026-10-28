@@ -8,10 +8,6 @@ _Last updated: {{DATE}}_
 
 Your settings, history and everything you type into the app are stored only on your phone. We do not have servers that receive them. Deleting the app, or tapping **Delete all my data** in Settings, removes them.
 
-## Your body profile (optional)
-
-If you fill in **My profile** (age, sex, height, weight, activity level), the app uses it on your phone to estimate daily needs. It is never sent anywhere. These numbers are general estimates, not medical advice.
-
 ## Advertising (Google AdMob)
 
 The free version shows ads from Google AdMob. To show and measure ads, Google may collect your device's advertising ID, approximate location from your IP address, and how you interact with ads.

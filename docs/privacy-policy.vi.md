@@ -8,10 +8,6 @@ _Cập nhật lần cuối: {{DATE}}_
 
 Cài đặt, lịch sử và mọi thứ bạn nhập vào ứng dụng chỉ lưu trên điện thoại. Chúng tôi không có máy chủ nhận những dữ liệu này. Xoá ứng dụng, hoặc bấm **Xoá toàn bộ dữ liệu của tôi** trong Cài đặt, sẽ xoá hết.
 
-## Thông tin cơ thể (tuỳ chọn)
-
-Nếu bạn điền **Hồ sơ của tôi** (tuổi, giới tính, chiều cao, cân nặng, mức vận động), ứng dụng dùng ngay trên máy để ước tính nhu cầu mỗi ngày. Dữ liệu không được gửi đi đâu. Đây là ước tính chung, không thay cho lời khuyên y tế.
-
 ## Quảng cáo (Google AdMob)
 
 Bản miễn phí hiển thị quảng cáo của Google AdMob. Để hiển thị và đo lường quảng cáo, Google có thể thu thập mã quảng cáo của thiết bị, vị trí gần đúng từ địa chỉ IP và cách bạn tương tác với quảng cáo.
