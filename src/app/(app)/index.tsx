@@ -3,174 +3,186 @@ import { router } from 'expo-router'
 import { Pencil, RotateCcw } from 'lucide-react-native'
 import { useEffect, useRef, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Pressable, ScrollView, useWindowDimensions, View } from 'react-native'
+import { Pressable, View } from 'react-native'
+import Animated, {
+  useAnimatedStyle,
+  useSharedValue,
+  withSequence,
+  withSpring,
+  withTiming,
+} from 'react-native-reanimated'
 
 import { Confetti } from '@/components/motion'
-import { Button, Chip, Screen, Switch, Text } from '@/components/ui'
-import { pickIndex, TextWheel, type TextWheelRef, useWheelStore } from '@/features/wheel'
+import { Button, Screen, Switch, Text } from '@/components/ui'
+import { ClassPicker, NoClass, pickName, useActiveClass, useClassStore } from '@/features/classroom'
 import { maybeShowInterstitial } from '@/lib/ads'
 import { analytics } from '@/lib/analytics'
-import { playEffect } from '@/lib/sound'
+import { playEffect, useScreenMusic } from '@/lib/sound'
 import { useThemeColors } from '@/lib/theme'
 
-export default function HomeScreen() {
+const ROLL_STEPS = 18
+
+export default function CallScreen() {
   const { t } = useTranslation()
   const { colors } = useThemeColors()
-  const { width } = useWindowDimensions()
-  const wheels = useWheelStore((state) => state.wheels)
-  const activeId = useWheelStore((state) => state.activeId)
-  const history = useWheelStore((state) => state.history)
-  const drawn = useWheelStore((state) => state.drawn)
-  const eliminate = useWheelStore((state) => state.eliminate)
-  const wheelRef = useRef<TextWheelRef>(null)
-  const [spinning, setSpinning] = useState(false)
-  const [result, setResult] = useState<string | null>(null)
+  const active = useActiveClass()
+  const calledMap = useClassStore((state) => state.called)
+  const noRepeat = useClassStore((state) => state.noRepeat)
+  const [pick, setPick] = useState<{ classId: string; name: string } | null>(null)
+  const [rolling, setRolling] = useState(false)
   const [burst, setBurst] = useState(0)
-  const wheel = wheels.find((item) => item.id === activeId) ?? wheels[0]
+  const timer = useRef<ReturnType<typeof setTimeout>>(undefined)
+  const scale = useSharedValue(1)
+  useScreenMusic('classroom')
 
-  // First launch: start with the yes/no wheel in the user's language
-  useEffect(() => {
-    if (wheels.length) return
-    useWheelStore.getState().save({
-      emoji: '🤔',
-      name: t('wheel.presets.yesno.name'),
-      options: t('wheel.presets.yesno.options', { returnObjects: true }) as string[],
-    })
-  }, [wheels.length, t])
+  useEffect(() => () => clearTimeout(timer.current), [])
 
-  if (!wheel) return null
+  const shown = pick && pick.classId === active?.id ? pick.name : null
+  const nameStyle = useAnimatedStyle(() => ({ transform: [{ scale: scale.value }] }))
 
-  const allDrawn = eliminate && drawn.length >= wheel.options.length - 1
-
-  const spin = () => {
-    if (spinning) return
-    const index = pickIndex(wheel.options.length, eliminate ? drawn : [])
-    if (index < 0) return
-    setResult(null)
-    setSpinning(true)
-    playEffect('spin')
-    wheelRef.current?.spinTo(index)
+  if (!active) {
+    return (
+      <Screen scroll contentClassName="gap-4">
+        <Text variant="h1">{t('classroom.callTitle')}</Text>
+        <NoClass />
+      </Screen>
+    )
   }
 
-  const onSpinEnd = (index: number) => {
-    setSpinning(false)
-    setResult(wheel.options[index]!)
-    setBurst((value) => value + 1)
-    void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success)
-    playEffect('win')
-    useWheelStore.getState().record(wheel, index)
-    analytics.track({ name: 'wheel_spun', options: wheel.options.length, eliminate })
-    maybeShowInterstitial()
+  const called = calledMap[active.id] ?? []
+  const allCalled =
+    noRepeat && active.students.length > 0 && called.length >= active.students.length
+
+  const call = () => {
+    if (rolling) return
+    const winner = pickName(active.students, noRepeat ? called : [])
+    if (!winner) return
+    setRolling(true)
+    playEffect('drumroll')
+    let step = 0
+    const tick = () => {
+      step++
+      if (step < ROLL_STEPS) {
+        setPick({
+          classId: active.id,
+          name: active.students[Math.floor(Math.random() * active.students.length)]!,
+        })
+        void Haptics.selectionAsync()
+        timer.current = setTimeout(tick, 40 + step * step * 0.6)
+        return
+      }
+      setPick({ classId: active.id, name: winner })
+      setRolling(false)
+      setBurst((value) => value + 1)
+      scale.value = withSequence(withTiming(1.25, { duration: 140 }), withSpring(1, { damping: 8 }))
+      void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success)
+      playEffect('win')
+      if (noRepeat) useClassStore.getState().markCalled(active.id, winner)
+      analytics.track({ name: 'name_called', students: active.students.length, noRepeat })
+      maybeShowInterstitial()
+    }
+    tick()
   }
 
   return (
     <Screen scroll contentClassName="gap-4">
-      <Text variant="h1">{t('wheel.title')}</Text>
+      <Text variant="h1">{t('classroom.callTitle')}</Text>
+      <ClassPicker disabled={rolling} />
 
-      <ScrollView
-        horizontal
-        showsHorizontalScrollIndicator={false}
-        contentContainerClassName="gap-2"
-      >
-        {wheels.map((item) => (
-          <Chip
-            key={item.id}
-            emoji={item.emoji}
-            label={item.name}
-            selected={item.id === wheel.id}
-            onPress={() => !spinning && useWheelStore.getState().select(item.id)}
-          />
-        ))}
-        <Chip emoji="➕" label={t('wheel.new')} onPress={() => router.push('/wheel')} />
-      </ScrollView>
-
-      <View className="items-center">
-        {burst > 0 && <Confetti burstKey={String(burst)} emojis={['🎉', '✨', '💜', '⭐']} />}
-        <TextWheel
-          ref={wheelRef}
-          options={wheel.options}
-          drawn={eliminate ? drawn : []}
-          size={Math.min(width - 40, 380)}
-          onSpinEnd={onSpinEnd}
-        />
-      </View>
-
-      {result && !spinning && (
-        <View className="items-center gap-1 rounded-3xl bg-primary p-5">
-          <Text className="text-primary-foreground">{t('wheel.result')}</Text>
-          <Text variant="h2" className="text-center text-primary-foreground">
-            {result}
+      <View className="min-h-64 items-center justify-center gap-3 overflow-hidden rounded-3xl bg-primary p-6">
+        <View className="absolute -right-10 -top-12 size-40 rounded-full bg-white/10" />
+        <View className="absolute -bottom-14 -left-8 size-36 rounded-full bg-white/10" />
+        <View className="absolute bottom-6 right-8 size-6 rounded-full bg-white/15" />
+        {burst > 0 && <Confetti burstKey={String(burst)} emojis={['🎉', '✨', '⭐', '🙌']} />}
+        <View className="size-16 items-center justify-center rounded-full border-4 border-white/40 bg-white/20">
+          <Text className="font-nunito-black text-3xl leading-10 text-primary-foreground">
+            {shown ? shown.charAt(0).toLocaleUpperCase() : '🙋'}
           </Text>
         </View>
-      )}
+        <Text className="text-primary-foreground opacity-90">
+          {shown
+            ? rolling
+              ? t('classroom.rolling')
+              : t('classroom.yourTurn')
+            : t('classroom.ready')}
+        </Text>
+        <Animated.View style={nameStyle}>
+          <Text
+            className="text-center font-nunito-black text-5xl leading-[60px] text-primary-foreground"
+            numberOfLines={2}
+            adjustsFontSizeToFit
+          >
+            {shown ?? '?'}
+          </Text>
+        </Animated.View>
+      </View>
 
-      {allDrawn ? (
+      {allCalled ? (
         <Button
+          size="lg"
           icon={RotateCcw}
-          label={t('wheel.resetDrawn')}
-          onPress={() => useWheelStore.getState().resetDrawn()}
+          label={t('classroom.restart')}
+          onPress={() => useClassStore.getState().resetCalled(active.id)}
         />
       ) : (
         <Button
           size="lg"
-          label={spinning ? t('wheel.spinning') : t('wheel.spin')}
-          disabled={spinning}
-          onPress={spin}
-          testID="spin"
+          label={rolling ? t('classroom.rolling') : t('classroom.call')}
+          disabled={rolling || !active.students.length}
+          onPress={call}
+          testID="call-name"
         />
       )}
 
       <View className="flex-row items-center gap-3 rounded-2xl border border-border bg-card p-4">
         <View className="flex-1">
-          <Text variant="label">{t('wheel.eliminate')}</Text>
+          <Text variant="label">{t('classroom.noRepeat')}</Text>
           <Text variant="caption" tone="muted">
-            {t('wheel.eliminateHint')}
+            {t('classroom.calledCount', { called: called.length, total: active.students.length })}
           </Text>
         </View>
         <Switch
-          value={eliminate}
-          onValueChange={(value) => useWheelStore.getState().setEliminate(value)}
+          value={noRepeat}
+          onValueChange={(value) => useClassStore.getState().setNoRepeat(value)}
+          accessibilityLabel={t('classroom.noRepeat')}
         />
       </View>
 
+      {noRepeat && called.length > 0 && (
+        <View className="gap-2 rounded-2xl border border-border bg-card p-4">
+          <View className="flex-row items-center justify-between">
+            <Text variant="h3">{t('classroom.calledTitle')}</Text>
+            <Pressable
+              accessibilityRole="button"
+              hitSlop={8}
+              onPress={() => useClassStore.getState().resetCalled(active.id)}
+            >
+              <Text variant="caption" tone="muted">
+                {t('classroom.restart')}
+              </Text>
+            </Pressable>
+          </View>
+          <View className="flex-row flex-wrap gap-2">
+            {called.map((name) => (
+              <View key={name} className="rounded-full bg-secondary px-3 py-1">
+                <Text variant="caption">{name}</Text>
+              </View>
+            ))}
+          </View>
+        </View>
+      )}
+
       <Pressable
         accessibilityRole="button"
-        onPress={() => router.push({ pathname: '/wheel', params: { id: wheel.id } })}
+        onPress={() => router.push({ pathname: '/class', params: { id: active.id } })}
         className="flex-row items-center gap-3 rounded-2xl bg-secondary p-4 active:opacity-70"
       >
         <Pencil size={20} color={colors.primary} />
         <Text variant="label" className="flex-1" numberOfLines={1}>
-          {t('wheel.edit', { name: wheel.name })}
+          {t('classroom.editClass', { name: active.name, count: active.students.length })}
         </Text>
         <Text tone="primary">›</Text>
       </Pressable>
-
-      {history.length > 0 && (
-        <View className="gap-2 rounded-2xl border border-border bg-card p-4">
-          <View className="flex-row items-center justify-between">
-            <Text variant="h3">{t('wheel.history')}</Text>
-            <Pressable
-              accessibilityRole="button"
-              onPress={() => useWheelStore.getState().clearHistory()}
-              hitSlop={8}
-            >
-              <Text variant="caption" tone="muted">
-                {t('wheel.clear')}
-              </Text>
-            </Pressable>
-          </View>
-          {history.slice(0, 8).map((item) => (
-            <View key={item.id} className="flex-row justify-between gap-3">
-              <Text className="flex-1" numberOfLines={1}>
-                {item.option}
-              </Text>
-              <Text variant="caption" tone="muted" numberOfLines={1} className="max-w-[45%]">
-                {item.wheel}
-              </Text>
-            </View>
-          ))}
-        </View>
-      )}
     </Screen>
   )
 }

@@ -226,6 +226,48 @@ def world():
         tr.add(s, kick(), 0.35)
     return tr
 
+
+def classroom():
+    """Bouncy ukulele, marimba hook and hand claps: playful classroom energy"""
+    beat = 60 / 124; bars = 8; tr = Track(bars * 4 * beat)
+    chords = [[60, 64, 67, 72], [57, 60, 64, 69], [53, 57, 60, 65], [55, 59, 62, 67]] * 2
+    basses = [36, 33, 29, 31] * 2
+    hook = [(0, 76), (0.5, 79), (1, 81), (1.5, 79), (2, 76), (3, 72), (3.5, 74)]
+    answer = [(0, 77), (0.5, 76), (1, 74), (2, 72), (2.5, 74), (3, 76)]
+    marimba = lambda p: bar(midi(p), 0.8, ((1, 1, 7), (4, 0.25, 25), (10, 0.06, 60)))
+    for b in range(bars):
+        s = b * 4 * beat
+        for off, down in [(0, 1), (1, 1), (1.5, 0), (2.5, 0), (3, 1), (3.5, 0)]:
+            strum(chords[b], s + off * beat, tr, 0.13, bool(down), 0.7)
+        tr.add(s, pluck(midi(basses[b]), 1.4, 0.2, 0.996, seed=b), 0.5)
+        tr.add(s + 2 * beat, pluck(midi(basses[b] + 7), 1.0, 0.2, 0.996, seed=b + 1), 0.4)
+        tr.add(s, kick(120, 50, 0.25), 0.4); tr.add(s + 2 * beat, kick(120, 50, 0.25), 0.3)
+        for q in (1, 3):
+            tr.add(s + q * beat, noise(0.12, 38, seed=b * 7 + q, smooth=0.3), 0.3)
+        for q in range(8): tr.add(s + q * beat / 2, shaker(), 0.08)
+        line = hook if b % 2 == 0 else answer
+        shift = 0 if b < 4 else (-3 if b % 4 == 1 else 0)
+        for off, p in line: tr.add(s + off * beat, marimba(p + shift), 0.32)
+        if b % 4 == 3: tr.add(s + 3.5 * beat, ching(), 0.12)
+    return tr
+
+def focus():
+    """Calm lo-fi keys with a soft tick: background while the countdown runs"""
+    beat = 60 / 84; bars = 8; tr = Track(bars * 4 * beat)
+    chords = [[57, 60, 64, 67], [53, 57, 60, 64], [48, 52, 55, 59], [55, 59, 62, 65]] * 2
+    keys = lambda p: bar(midi(p), 2.2, ((1, 1, 2.5), (2, 0.25, 4), (3, 0.08, 7)))
+    rng = random.Random(88)
+    for b in range(bars):
+        s = b * 4 * beat
+        for k, m in enumerate(chords[b]): tr.add(s + k * 0.03, keys(m), 0.16)
+        tr.add(s, pad(midi(chords[b][0] - 12), 4 * beat + 0.4, 0.8), 0.7)
+        for q in range(4): tr.add(s + q * beat, woodblock(1800), 0.05)
+        tr.add(s, kick(90, 45, 0.3), 0.25); tr.add(s + 2.5 * beat, kick(90, 45, 0.3), 0.18)
+        for q in (1, 3): tr.add(s + q * beat, noise(0.1, 40, seed=b + q, smooth=0.5), 0.12)
+        for off in rng.sample([0.5, 1.5, 2, 3, 3.5], 2):
+            tr.add(s + off * beat, keys(rng.choice(chords[b]) + 12), 0.1)
+    return tr
+
 # ---------------- effects ----------------
 
 def sfx_spin():
@@ -281,7 +323,36 @@ def sfx_whoosh():
     tr.add(0, n, 1, wrap=False)
     return tr
 
+
+def sfx_drumroll():
+    """Snare roll that swells while names shuffle, ending on a cymbal hit"""
+    dur = 1.7; tr = Track(dur + 0.9); t = 0.0; k = 0
+    while t < dur:
+        level = 0.25 + 0.6 * (t / dur) ** 1.5
+        tr.add(t, noise(0.06, 55, seed=k, smooth=0.15), level, wrap=False)
+        t += 0.032; k += 1
+    tr.add(dur, kick(140, 50, 0.4), 0.8, wrap=False)
+    tr.add(dur, [s * 0.6 for s in noise(0.9, 4, seed=99, smooth=0.0)], 0.5, wrap=False)
+    return tr
+
+def sfx_tick():
+    tr = Track(0.15)
+    tr.add(0, woodblock(1400), 0.8, wrap=False)
+    return tr
+
+def sfx_fanfare():
+    """Brassy ta-da for time's up"""
+    tr = Track(2.2)
+    brass = lambda p, d: bar(midi(p), d, ((1, 1, 3), (2, 0.6, 4), (3, 0.4, 5), (4, 0.2, 7)))
+    for at, p, d in [(0, 67, 0.3), (0.15, 67, 0.3), (0.3, 67, 0.3), (0.45, 72, 1.6)]:
+        for h in (0, 4, 7): tr.add(at, brass(p + h, d), 0.3, wrap=False)
+    tr.add(0.45, ching(), 0.3, wrap=False)
+    tr.add(0.45, kick(130, 50), 0.6, wrap=False)
+    return tr
+
 jobs = dict(
+    music_classroom=classroom, music_focus=focus,
+    sfx_drumroll=sfx_drumroll, sfx_tick=sfx_tick, sfx_fanfare=sfx_fanfare,
     music_world=world, music_vietnamese=vietnamese, music_chinese=chinese, music_korean=korean,
     music_japanese=japanese, music_thai=thai, music_western=western,
     sfx_spin=sfx_spin, sfx_win=sfx_win, sfx_tap=sfx_tap, sfx_add=sfx_add,

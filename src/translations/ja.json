@@ -17,8 +17,11 @@
     "servings_other": "{{count}}人分"
   },
   "tabs": {
-    "home": "ホーム",
-    "settings": "設定"
+    "home": "指名",
+    "settings": "設定",
+    "groups": "班分け",
+    "score": "得点",
+    "spin": "ルーレット"
   },
   "settings": {
     "title": "設定",
@@ -168,7 +171,7 @@
   },
   "welcome": {
     "languageTitle": "{{app}}へようこそ",
-    "languageHint": "毎日の小さな習慣を、やさしく。言語を選んでください。",
+    "languageHint": "指名、班分け、得点とタイマー。言語を選んでください。",
     "remindersHint": "毎日のやさしいリマインダー",
     "next": "次へ",
     "start": "はじめよう！"
@@ -248,5 +251,72 @@
         "options": ["1", "2", "3", "4", "5", "6"]
       }
     }
+  },
+  "classroom": {
+    "callTitle": "次は誰？ 🙋",
+    "groupsTitle": "班分け 👥",
+    "scoreTitle": "得点ボード 🏆",
+    "newClass": "新しいクラス",
+    "emptyTitle": "クラスを追加しよう",
+    "emptyBody": "名前リストを一度貼り付けるだけで、指名・班分け・得点がワンタップでできます。",
+    "createClass": "クラスを作る",
+    "trySample": "サンプルクラスで試す",
+    "sampleName": "サンプルクラス",
+    "sampleStudents": [
+      "はると",
+      "ゆい",
+      "そうた",
+      "さくら",
+      "りく",
+      "ひな",
+      "ゆうと",
+      "めい",
+      "こはる",
+      "れん",
+      "あおい",
+      "いつき"
+    ],
+    "ready": "準備はいい？",
+    "rolling": "選んでいます…",
+    "yourTurn": "あなたの番！",
+    "call": "指名する！",
+    "restart": "新しいラウンド",
+    "noRepeat": "同じ人を指名しない",
+    "calledCount": "{{total}}人中{{called}}人",
+    "calledTitle": "指名済み",
+    "editClass": "「{{name}}」を編集・{{count}}人",
+    "groupCount": "班の数",
+    "perGroup_one": "1班あたり約{{count}}人",
+    "perGroup_other": "1班あたり約{{count}}人",
+    "split": "班分けする！",
+    "splitAgain": "もう一度",
+    "group": "{{n}}班",
+    "useAsTeams": "この班で得点をつける",
+    "teams": "チーム",
+    "team": "チーム{{n}}",
+    "noTeams": "先に班分けするか、4チームで始めましょう。",
+    "makeTeams": "4チームで始める",
+    "resetScores": "得点をリセット",
+    "resetScoresTitle": "全チームを0点に戻しますか？",
+    "minusPoint": "{{team}}から1点引く",
+    "plusPoint": "{{team}}に1点",
+    "timeUp": "時間です！",
+    "minutes_one": "{{count}}分",
+    "minutes_other": "{{count}}分",
+    "start": "スタート",
+    "pause": "一時停止",
+    "reset": "リセット",
+    "newTitle": "新しいクラス",
+    "editTitle": "クラスを編集",
+    "className": "クラス名",
+    "classNamePlaceholder": "例：5年1組、月曜クラブ",
+    "students": "生徒（{{count}}/{{max}}）",
+    "studentsHint": "1行に1人、またはカンマ区切り。表計算ソフトから貼り付けもOK。",
+    "studentsPlaceholder": "はると\nゆい\nそうた",
+    "delete": "クラスを削除",
+    "deleteTitle": "このクラスを削除しますか？",
+    "deleteBody": "「{{name}}」と名前リストが削除されます。",
+    "members_one": "{{count}}人",
+    "members_other": "{{count}}人"
   }
 }

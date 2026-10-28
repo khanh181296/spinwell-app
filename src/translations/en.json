@@ -18,8 +18,11 @@
     "servings_other": "{{count}} servings"
   },
   "tabs": {
-    "home": "Home",
-    "settings": "Settings"
+    "home": "Call",
+    "settings": "Settings",
+    "groups": "Groups",
+    "score": "Score",
+    "spin": "Wheel"
   },
   "settings": {
     "title": "Settings",
@@ -169,7 +172,7 @@
   },
   "welcome": {
     "languageTitle": "Welcome to {{app}}",
-    "languageHint": "Small daily habits, done the friendly way. Pick your language.",
+    "languageHint": "Call names, split groups, keep score and time. Pick your language.",
     "remindersHint": "A gentle daily reminder",
     "next": "Next",
     "start": "Let’s go!"
@@ -256,5 +259,72 @@
         "options": ["1", "2", "3", "4", "5", "6"]
       }
     }
+  },
+  "classroom": {
+    "callTitle": "Who's next? 🙋",
+    "groupsTitle": "Split groups 👥",
+    "scoreTitle": "Scoreboard 🏆",
+    "newClass": "New class",
+    "emptyTitle": "Add your class",
+    "emptyBody": "Paste your list of names once, then call on students, split groups and keep score in a tap.",
+    "createClass": "Create a class",
+    "trySample": "Try a sample class",
+    "sampleName": "Sample class",
+    "sampleStudents": [
+      "Emma",
+      "Liam",
+      "Olivia",
+      "Noah",
+      "Ava",
+      "Lucas",
+      "Mia",
+      "Ethan",
+      "Sophia",
+      "Leo",
+      "Chloe",
+      "Jack"
+    ],
+    "ready": "Ready when you are",
+    "rolling": "Shuffling…",
+    "yourTurn": "Your turn!",
+    "call": "Pick a name!",
+    "restart": "Start a new round",
+    "noRepeat": "Don't repeat names",
+    "calledCount": "Called {{called}} of {{total}}",
+    "calledTitle": "Already called",
+    "editClass": "Edit “{{name}}” · {{count}} students",
+    "groupCount": "Number of groups",
+    "perGroup_one": "About {{count}} person per group",
+    "perGroup_other": "About {{count}} people per group",
+    "split": "Split now!",
+    "splitAgain": "Shuffle again",
+    "group": "Group {{n}}",
+    "useAsTeams": "Use these groups as teams",
+    "teams": "Teams",
+    "team": "Team {{n}}",
+    "noTeams": "Split groups first, or start with 4 teams.",
+    "makeTeams": "Start with 4 teams",
+    "resetScores": "Reset scores",
+    "resetScoresTitle": "Set every team back to 0?",
+    "minusPoint": "Take a point from {{team}}",
+    "plusPoint": "Give {{team}} a point",
+    "timeUp": "Time's up!",
+    "minutes_one": "{{count}} min",
+    "minutes_other": "{{count}} min",
+    "start": "Start",
+    "pause": "Pause",
+    "reset": "Reset",
+    "newTitle": "New class",
+    "editTitle": "Edit class",
+    "className": "Class name",
+    "classNamePlaceholder": "e.g. Grade 5A, Monday club",
+    "students": "Students ({{count}}/{{max}})",
+    "studentsHint": "One name per line, or separate with commas. You can paste from a spreadsheet.",
+    "studentsPlaceholder": "Emma\nLiam\nOlivia",
+    "delete": "Delete class",
+    "deleteTitle": "Delete this class?",
+    "deleteBody": "“{{name}}” and its names will be removed.",
+    "members_one": "{{count}} person",
+    "members_other": "{{count}} people"
   }
 }

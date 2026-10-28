@@ -18,8 +18,11 @@
     "servings_other": "{{count}} porciones"
   },
   "tabs": {
-    "home": "Inicio",
-    "settings": "Ajustes"
+    "home": "Nombrar",
+    "settings": "Ajustes",
+    "groups": "Grupos",
+    "score": "Puntos",
+    "spin": "Ruleta"
   },
   "settings": {
     "title": "Ajustes",
@@ -169,7 +172,7 @@
   },
   "welcome": {
     "languageTitle": "Bienvenido a {{app}}",
-    "languageHint": "Pequeños hábitos diarios, de forma amable. Elige tu idioma.",
+    "languageHint": "Elige nombres, haz grupos, lleva puntos y tiempo. Elige tu idioma.",
     "remindersHint": "Un recordatorio diario suave",
     "next": "Siguiente",
     "start": "¡Vamos!"
@@ -256,5 +259,72 @@
         "options": ["1", "2", "3", "4", "5", "6"]
       }
     }
+  },
+  "classroom": {
+    "callTitle": "¿Quién sigue? 🙋",
+    "groupsTitle": "Hacer grupos 👥",
+    "scoreTitle": "Marcador 🏆",
+    "newClass": "Nueva clase",
+    "emptyTitle": "Añade tu clase",
+    "emptyBody": "Pega tu lista de nombres una vez y luego elige alumnos, haz grupos y lleva puntos con un toque.",
+    "createClass": "Crear una clase",
+    "trySample": "Probar una clase de ejemplo",
+    "sampleName": "Clase de ejemplo",
+    "sampleStudents": [
+      "Lucía",
+      "Mateo",
+      "Sofía",
+      "Hugo",
+      "Martina",
+      "Leo",
+      "Valeria",
+      "Pablo",
+      "Paula",
+      "Daniel",
+      "Julia",
+      "Álvaro"
+    ],
+    "ready": "Cuando quieras",
+    "rolling": "Barajando…",
+    "yourTurn": "¡Te toca!",
+    "call": "¡Elegir nombre!",
+    "restart": "Empezar otra ronda",
+    "noRepeat": "No repetir nombres",
+    "calledCount": "Elegidos {{called}} de {{total}}",
+    "calledTitle": "Ya elegidos",
+    "editClass": "Editar «{{name}}» · {{count}} alumnos",
+    "groupCount": "Número de grupos",
+    "perGroup_one": "Unas {{count}} persona por grupo",
+    "perGroup_other": "Unas {{count}} personas por grupo",
+    "split": "¡Hacer grupos!",
+    "splitAgain": "Barajar de nuevo",
+    "group": "Grupo {{n}}",
+    "useAsTeams": "Usar estos grupos como equipos",
+    "teams": "Equipos",
+    "team": "Equipo {{n}}",
+    "noTeams": "Haz grupos primero o empieza con 4 equipos.",
+    "makeTeams": "Empezar con 4 equipos",
+    "resetScores": "Reiniciar puntos",
+    "resetScoresTitle": "¿Poner a 0 todos los equipos?",
+    "minusPoint": "Quitar un punto a {{team}}",
+    "plusPoint": "Dar un punto a {{team}}",
+    "timeUp": "¡Tiempo!",
+    "minutes_one": "{{count}} min",
+    "minutes_other": "{{count}} min",
+    "start": "Empezar",
+    "pause": "Pausa",
+    "reset": "Reiniciar",
+    "newTitle": "Nueva clase",
+    "editTitle": "Editar clase",
+    "className": "Nombre de la clase",
+    "classNamePlaceholder": "p. ej. 5.º A, club del lunes",
+    "students": "Alumnos ({{count}}/{{max}})",
+    "studentsHint": "Un nombre por línea o separados por comas. Puedes pegarlos desde una hoja de cálculo.",
+    "studentsPlaceholder": "Lucía\nMateo\nSofía",
+    "delete": "Eliminar clase",
+    "deleteTitle": "¿Eliminar esta clase?",
+    "deleteBody": "Se eliminará «{{name}}» y sus nombres.",
+    "members_one": "{{count}} persona",
+    "members_other": "{{count}} personas"
   }
 }

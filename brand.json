@@ -4,10 +4,13 @@
   "scheme": "spinwell",
   "package": "com.khanhduc.spinwell",
   "color": "#9B7BF0",
-  "emoji": "🎡",
+  "emoji": "🏫",
   "reminderTimes": ["09:00", "20:00"],
   "tabEmoji": {
-    "index": "🏠",
+    "index": "🙋",
+    "groups": "👥",
+    "score": "🏆",
+    "spin": "🎡",
     "settings": "⚙️"
   }
 }

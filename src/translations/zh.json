@@ -17,8 +17,11 @@
     "servings_other": "{{count}} 人份"
   },
   "tabs": {
-    "home": "首页",
-    "settings": "设置"
+    "home": "点名",
+    "settings": "设置",
+    "groups": "分组",
+    "score": "计分",
+    "spin": "转盘"
   },
   "settings": {
     "title": "设置",
@@ -168,7 +171,7 @@
   },
   "welcome": {
     "languageTitle": "欢迎来到 {{app}}",
-    "languageHint": "每天的小习惯，轻松完成。请选择语言。",
+    "languageHint": "随机点名、分组、计分和计时。请选择语言。",
     "remindersHint": "每天一次温柔提醒",
     "next": "下一步",
     "start": "开始吧！"
@@ -248,5 +251,72 @@
         "options": ["1", "2", "3", "4", "5", "6"]
       }
     }
+  },
+  "classroom": {
+    "callTitle": "下一位是谁？🙋",
+    "groupsTitle": "随机分组 👥",
+    "scoreTitle": "计分板 🏆",
+    "newClass": "新班级",
+    "emptyTitle": "添加你的班级",
+    "emptyBody": "粘贴一次名单，就能一键点名、分组和计分。",
+    "createClass": "创建班级",
+    "trySample": "试用示例班级",
+    "sampleName": "示例班级",
+    "sampleStudents": [
+      "子轩",
+      "欣怡",
+      "浩然",
+      "梓涵",
+      "宇航",
+      "雨桐",
+      "俊杰",
+      "思琪",
+      "一诺",
+      "嘉怡",
+      "明轩",
+      "可馨"
+    ],
+    "ready": "准备好了吗",
+    "rolling": "正在抽取…",
+    "yourTurn": "轮到你啦！",
+    "call": "点名！",
+    "restart": "开始新一轮",
+    "noRepeat": "不重复点名",
+    "calledCount": "已点 {{called}}/{{total}}",
+    "calledTitle": "已点到",
+    "editClass": "编辑“{{name}}”· {{count}} 人",
+    "groupCount": "组数",
+    "perGroup_one": "每组约 {{count}} 人",
+    "perGroup_other": "每组约 {{count}} 人",
+    "split": "马上分组！",
+    "splitAgain": "重新分组",
+    "group": "第 {{n}} 组",
+    "useAsTeams": "用这些组来计分",
+    "teams": "队伍",
+    "team": "第 {{n}} 队",
+    "noTeams": "先分组，或者从 4 支队伍开始。",
+    "makeTeams": "从 4 支队伍开始",
+    "resetScores": "清零分数",
+    "resetScoresTitle": "把所有队伍分数清零？",
+    "minusPoint": "给{{team}}减一分",
+    "plusPoint": "给{{team}}加一分",
+    "timeUp": "时间到！",
+    "minutes_one": "{{count}} 分钟",
+    "minutes_other": "{{count}} 分钟",
+    "start": "开始",
+    "pause": "暂停",
+    "reset": "重置",
+    "newTitle": "新班级",
+    "editTitle": "编辑班级",
+    "className": "班级名称",
+    "classNamePlaceholder": "例如：五年级一班、周一社团",
+    "students": "学生（{{count}}/{{max}}）",
+    "studentsHint": "每行一个名字，或用逗号分隔。可以直接从表格粘贴。",
+    "studentsPlaceholder": "子轩\n欣怡\n浩然",
+    "delete": "删除班级",
+    "deleteTitle": "删除这个班级？",
+    "deleteBody": "“{{name}}”及名单将被删除。",
+    "members_one": "{{count}} 人",
+    "members_other": "{{count}} 人"
   }
 }

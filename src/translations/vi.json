@@ -18,8 +18,11 @@
     "servings_other": "{{count}} người ăn"
   },
   "tabs": {
-    "home": "Trang chủ",
-    "settings": "Cài đặt"
+    "home": "Gọi tên",
+    "settings": "Cài đặt",
+    "groups": "Chia nhóm",
+    "score": "Bảng điểm",
+    "spin": "Vòng quay"
   },
   "settings": {
     "title": "Cài đặt",
@@ -169,7 +172,7 @@
   },
   "welcome": {
     "languageTitle": "Chào mừng tới {{app}}",
-    "languageHint": "Thói quen nhỏ mỗi ngày, làm thật nhẹ nhàng. Chọn ngôn ngữ của bạn.",
+    "languageHint": "Gọi tên, chia nhóm, tính điểm và bấm giờ. Chọn ngôn ngữ của bạn.",
     "remindersHint": "Nhắc nhẹ mỗi ngày",
     "next": "Tiếp tục",
     "start": "Bắt đầu thôi!"
@@ -256,5 +259,72 @@
         "options": ["1", "2", "3", "4", "5", "6"]
       }
     }
+  },
+  "classroom": {
+    "callTitle": "Ai trả lời nào? 🙋",
+    "groupsTitle": "Chia nhóm 👥",
+    "scoreTitle": "Bảng điểm 🏆",
+    "newClass": "Lớp mới",
+    "emptyTitle": "Thêm lớp của bạn",
+    "emptyBody": "Dán danh sách tên một lần, rồi gọi tên, chia nhóm và tính điểm chỉ với một chạm.",
+    "createClass": "Tạo lớp",
+    "trySample": "Dùng thử lớp mẫu",
+    "sampleName": "Lớp mẫu",
+    "sampleStudents": [
+      "An",
+      "Bình",
+      "Chi",
+      "Dũng",
+      "Giang",
+      "Hà",
+      "Khang",
+      "Linh",
+      "Minh",
+      "Nam",
+      "Phương",
+      "Quân"
+    ],
+    "ready": "Sẵn sàng chưa nào",
+    "rolling": "Đang chọn…",
+    "yourTurn": "Đến lượt bạn!",
+    "call": "Gọi tên!",
+    "restart": "Bắt đầu lượt mới",
+    "noRepeat": "Không gọi lại người đã gọi",
+    "calledCount": "Đã gọi {{called}}/{{total}}",
+    "calledTitle": "Đã được gọi",
+    "editClass": "Sửa “{{name}}” · {{count}} học sinh",
+    "groupCount": "Số nhóm",
+    "perGroup_one": "Khoảng {{count}} người mỗi nhóm",
+    "perGroup_other": "Khoảng {{count}} người mỗi nhóm",
+    "split": "Chia ngay!",
+    "splitAgain": "Chia lại",
+    "group": "Nhóm {{n}}",
+    "useAsTeams": "Dùng các nhóm này để tính điểm",
+    "teams": "Các đội",
+    "team": "Đội {{n}}",
+    "noTeams": "Chia nhóm trước, hoặc bắt đầu với 4 đội.",
+    "makeTeams": "Bắt đầu với 4 đội",
+    "resetScores": "Đặt lại điểm",
+    "resetScoresTitle": "Đưa điểm mọi đội về 0?",
+    "minusPoint": "Trừ một điểm của {{team}}",
+    "plusPoint": "Cộng một điểm cho {{team}}",
+    "timeUp": "Hết giờ!",
+    "minutes_one": "{{count}} phút",
+    "minutes_other": "{{count}} phút",
+    "start": "Bắt đầu",
+    "pause": "Tạm dừng",
+    "reset": "Đặt lại",
+    "newTitle": "Lớp mới",
+    "editTitle": "Sửa lớp",
+    "className": "Tên lớp",
+    "classNamePlaceholder": "Ví dụ: Lớp 5A, CLB thứ Hai",
+    "students": "Học sinh ({{count}}/{{max}})",
+    "studentsHint": "Mỗi dòng một tên, hoặc cách nhau bằng dấu phẩy. Dán thẳng từ Excel hay Zalo được.",
+    "studentsPlaceholder": "An\nBình\nChi",
+    "delete": "Xoá lớp",
+    "deleteTitle": "Xoá lớp này?",
+    "deleteBody": "“{{name}}” và danh sách tên sẽ bị xoá.",
+    "members_one": "{{count}} người",
+    "members_other": "{{count}} người"
   }
 }

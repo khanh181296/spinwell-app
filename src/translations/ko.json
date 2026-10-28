@@ -17,8 +17,11 @@
     "servings_other": "{{count}}인분"
   },
   "tabs": {
-    "home": "홈",
-    "settings": "설정"
+    "home": "발표자",
+    "settings": "설정",
+    "groups": "모둠",
+    "score": "점수",
+    "spin": "룰렛"
   },
   "settings": {
     "title": "설정",
@@ -168,7 +171,7 @@
   },
   "welcome": {
     "languageTitle": "{{app}}에 오신 걸 환영해요",
-    "languageHint": "매일의 작은 습관을 다정하게. 언어를 선택하세요.",
+    "languageHint": "발표자 뽑기, 모둠 나누기, 점수와 타이머까지. 언어를 선택하세요.",
     "remindersHint": "하루 한 번 부드러운 알림",
     "next": "다음",
     "start": "시작해요!"
@@ -248,5 +251,72 @@
         "options": ["1", "2", "3", "4", "5", "6"]
       }
     }
+  },
+  "classroom": {
+    "callTitle": "다음은 누구? 🙋",
+    "groupsTitle": "모둠 나누기 👥",
+    "scoreTitle": "점수판 🏆",
+    "newClass": "새 반",
+    "emptyTitle": "우리 반을 추가하세요",
+    "emptyBody": "이름 목록을 한 번만 붙여 넣으면 발표자 뽑기, 모둠 나누기, 점수 기록이 한 번에 돼요.",
+    "createClass": "반 만들기",
+    "trySample": "예시 반으로 해 보기",
+    "sampleName": "예시 반",
+    "sampleStudents": [
+      "민준",
+      "서연",
+      "도윤",
+      "하윤",
+      "시우",
+      "지우",
+      "주원",
+      "서아",
+      "하준",
+      "지민",
+      "예준",
+      "수아"
+    ],
+    "ready": "준비됐나요?",
+    "rolling": "고르는 중…",
+    "yourTurn": "당신 차례!",
+    "call": "뽑기!",
+    "restart": "새 라운드 시작",
+    "noRepeat": "뽑힌 사람 다시 안 뽑기",
+    "calledCount": "{{total}}명 중 {{called}}명",
+    "calledTitle": "이미 뽑힌 사람",
+    "editClass": "“{{name}}” 편집 · {{count}}명",
+    "groupCount": "모둠 수",
+    "perGroup_one": "모둠당 약 {{count}}명",
+    "perGroup_other": "모둠당 약 {{count}}명",
+    "split": "나누기!",
+    "splitAgain": "다시 섞기",
+    "group": "{{n}}모둠",
+    "useAsTeams": "이 모둠으로 점수 기록",
+    "teams": "팀",
+    "team": "{{n}}팀",
+    "noTeams": "먼저 모둠을 나누거나 4팀으로 시작하세요.",
+    "makeTeams": "4팀으로 시작",
+    "resetScores": "점수 초기화",
+    "resetScoresTitle": "모든 팀 점수를 0으로 할까요?",
+    "minusPoint": "{{team}} 1점 빼기",
+    "plusPoint": "{{team}} 1점 주기",
+    "timeUp": "시간 끝!",
+    "minutes_one": "{{count}}분",
+    "minutes_other": "{{count}}분",
+    "start": "시작",
+    "pause": "일시정지",
+    "reset": "초기화",
+    "newTitle": "새 반",
+    "editTitle": "반 편집",
+    "className": "반 이름",
+    "classNamePlaceholder": "예: 5학년 1반, 월요일 동아리",
+    "students": "학생 ({{count}}/{{max}})",
+    "studentsHint": "한 줄에 한 명, 또는 쉼표로 구분하세요. 스프레드시트에서 붙여 넣어도 돼요.",
+    "studentsPlaceholder": "민준\n서연\n도윤",
+    "delete": "반 삭제",
+    "deleteTitle": "이 반을 삭제할까요?",
+    "deleteBody": "“{{name}}”과 이름 목록이 삭제돼요.",
+    "members_one": "{{count}}명",
+    "members_other": "{{count}}명"
   }
 }

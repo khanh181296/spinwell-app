@@ -94,6 +94,7 @@ function RootLayout() {
         <Stack.Screen name="licenses" />
         <Stack.Screen name="feedback" />
         <Stack.Screen name="wheel" />
+        <Stack.Screen name="class" />
         <Stack.Screen name="legal/[doc]" />
         <Stack.Screen name="welcome" options={{ gestureEnabled: false }} />
         <Stack.Screen name="premium" options={{ presentation: 'modal' }} />
