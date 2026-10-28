@@ -35,18 +35,13 @@
       "light": "Light",
       "dark": "Dark"
     },
-    "reminders": "Meal reminders",
-    "remindersHint": "A gentle nudge at 10:30 and 16:30",
+    "reminders": "Class reminder",
+    "remindersHint": "A gentle nudge at 7:30 every morning",
     "remindersDenied": "Notifications are off. Turn them on in your phone settings.",
     "privacy": "Ad privacy choices",
-    "disclaimer": "Recipes are for home cooking guidance. Check allergens and cook meat and eggs thoroughly.",
-    "units": "Units",
-    "unitsMetric": "Metric (g, ml)",
-    "unitsUs": "US (oz, cups)",
     "premium": "{{app}} Plus",
-    "body": "My calories",
     "music": "Background music",
-    "musicHint": "A little tune from each country",
+    "musicHint": "Cheerful tunes for class and focus",
     "effects": "Sound effects",
     "licenses": "Open-source licenses",
     "licensesHint": "{{app}} is built with these libraries and resources. Thank you to their authors.",
@@ -54,11 +49,11 @@
     "terms": "Terms of use",
     "deleteData": "Delete all my data",
     "deleteDataConfirm": "Delete all your data?",
-    "deleteDataMessage": "This erases your favorites, history, menu, lists, calorie profile and settings from this phone. It cannot be undone."
+    "deleteDataMessage": "Your classes, scores, wheels, history and settings on this phone will be deleted and can't be restored."
   },
   "reminders": {
     "title": "{{app}} ✨",
-    "body": "Your daily moment is ready. Tap to open."
+    "body": "Ready for class today? Tap to open {{app}}."
   },
   "validation": {
     "required": "This field is required"
@@ -86,17 +81,15 @@
   },
   "premium": {
     "title": "{{app}} Plus",
-    "subtitle": "Support a small indie app and cook without interruptions.",
+    "subtitle": "Support a small independent app and teach without ads.",
     "benefits": {
       "noAds": "No ads, ever",
-      "unlimitedSpins": "Unlimited spins",
-      "support": "Support new recipes and languages"
+      "support": "Support new tools and languages"
     },
     "buy": "Get Plus",
     "restore": "Restore purchase",
     "comingSoon": "Plus opens once the app is on the store. Thanks for your patience!",
-    "active": "You're a Plus member 💛",
-    "unlimited": "Unlimited spins with Plus"
+    "active": "You're a Plus member 💛"
   },
   "body": {
     "title": "My calories",
@@ -173,7 +166,7 @@
   "welcome": {
     "languageTitle": "Welcome to {{app}}",
     "languageHint": "Call names, split groups, keep score and time. Pick your language.",
-    "remindersHint": "A gentle daily reminder",
+    "remindersHint": "A gentle nudge before class",
     "next": "Next",
     "start": "Let’s go!"
   },

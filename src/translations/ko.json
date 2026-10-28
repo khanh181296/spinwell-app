@@ -34,18 +34,13 @@
       "light": "라이트",
       "dark": "다크"
     },
-    "reminders": "식사 알림",
-    "remindersHint": "10:30과 16:30에 살짝 알려 드려요",
+    "reminders": "수업 알림",
+    "remindersHint": "매일 아침 7:30에 살짝 알려 드려요",
     "remindersDenied": "알림이 꺼져 있어요. 휴대폰 설정에서 켜 주세요.",
     "privacy": "광고 개인정보 설정",
-    "disclaimer": "레시피는 가정 요리를 위한 참고용입니다. 알레르기 성분을 확인하고 고기와 달걀은 충분히 익혀 주세요.",
-    "units": "단위",
-    "unitsMetric": "미터법(g, ml)",
-    "unitsUs": "미국식(oz, 컵)",
     "premium": "{{app}} Plus",
-    "body": "내 칼로리",
     "music": "배경 음악",
-    "musicHint": "나라마다 다른 작은 멜로디",
+    "musicHint": "수업과 집중을 위한 신나는 음악",
     "effects": "효과음",
     "licenses": "오픈소스 라이선스",
     "licensesHint": "이 앱은 아래 라이브러리와 자료로 만들어졌어요. 제작자분들께 감사드려요.",
@@ -53,11 +48,11 @@
     "terms": "이용약관",
     "deleteData": "내 데이터 모두 삭제",
     "deleteDataConfirm": "모든 데이터를 삭제할까요?",
-    "deleteDataMessage": "이 휴대폰에 저장된 즐겨찾기, 기록, 식단, 목록, 칼로리 정보, 설정이 삭제되며 되돌릴 수 없어요."
+    "deleteDataMessage": "이 휴대폰의 반, 점수, 룰렛, 기록, 설정이 삭제되며 복구할 수 없어요."
   },
   "reminders": {
     "title": "{{app}} ✨",
-    "body": "오늘의 시간이에요. 눌러서 열어 보세요."
+    "body": "오늘 수업 준비됐나요? 탭해서 {{app}} 열기."
   },
   "validation": {
     "required": "필수 입력 항목이에요"
@@ -85,17 +80,15 @@
   },
   "premium": {
     "title": "{{app}} Plus",
-    "subtitle": "작은 인디 앱을 응원하고 방해 없이 요리하세요.",
+    "subtitle": "작은 독립 앱을 응원하고 광고 없이 수업하세요.",
     "benefits": {
       "noAds": "광고 없음",
-      "unlimitedSpins": "룰렛 무제한",
-      "support": "새 레시피와 언어 추가를 응원"
+      "support": "새 도구와 언어 개발 응원"
     },
     "buy": "Plus 시작하기",
     "restore": "구매 복원",
     "comingSoon": "Plus는 앱이 스토어에 출시되면 열려요. 기다려 주셔서 감사해요!",
-    "active": "Plus 회원이에요 💛",
-    "unlimited": "Plus로 룰렛 무제한"
+    "active": "Plus 회원이에요 💛"
   },
   "body": {
     "title": "내 칼로리",
@@ -172,7 +165,7 @@
   "welcome": {
     "languageTitle": "{{app}}에 오신 걸 환영해요",
     "languageHint": "발표자 뽑기, 모둠 나누기, 점수와 타이머까지. 언어를 선택하세요.",
-    "remindersHint": "하루 한 번 부드러운 알림",
+    "remindersHint": "수업 전에 살짝 알려 드려요",
     "next": "다음",
     "start": "시작해요!"
   },

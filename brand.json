@@ -5,7 +5,7 @@
   "package": "com.khanhduc.spinwell",
   "color": "#9B7BF0",
   "emoji": "🏫",
-  "reminderTimes": ["09:00", "20:00"],
+  "reminderTimes": ["07:30"],
   "tabEmoji": {
     "index": "🙋",
     "groups": "👥",

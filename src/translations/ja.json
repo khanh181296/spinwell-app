@@ -34,18 +34,13 @@
       "light": "ライト",
       "dark": "ダーク"
     },
-    "reminders": "ごはんリマインダー",
-    "remindersHint": "10:30と16:30にそっとお知らせ",
+    "reminders": "授業前のリマインダー",
+    "remindersHint": "毎朝7:30にそっとお知らせ",
     "remindersDenied": "通知がオフです。端末の設定でオンにしてください。",
     "privacy": "広告のプライバシー設定",
-    "disclaimer": "レシピは家庭料理の参考です。アレルギーに注意し、肉や卵は十分に加熱してください。",
-    "units": "単位",
-    "unitsMetric": "メートル法（g、ml）",
-    "unitsUs": "米国式（oz、カップ）",
     "premium": "{{app}} Plus",
-    "body": "わたしのカロリー",
     "music": "BGM",
-    "musicHint": "国ごとのちいさなメロディー",
+    "musicHint": "授業と集中のための楽しい音楽",
     "effects": "効果音",
     "licenses": "オープンソースライセンス",
     "licensesHint": "このアプリは以下のライブラリと素材で作られています。作者の皆さまに感謝します。",
@@ -53,11 +48,11 @@
     "terms": "利用規約",
     "deleteData": "すべてのデータを削除",
     "deleteDataConfirm": "すべてのデータを削除しますか？",
-    "deleteDataMessage": "この端末に保存されたお気に入り、履歴、献立、リスト、カロリー情報、設定が削除されます。元に戻せません。"
+    "deleteDataMessage": "この端末のクラス、得点、ルーレット、履歴、設定が削除され、元に戻せません。"
   },
   "reminders": {
     "title": "{{app}} ✨",
-    "body": "今日の時間です。タップして開きましょう。"
+    "body": "今日の授業の準備はOK？タップして{{app}}を開く。"
   },
   "validation": {
     "required": "必須項目です"
@@ -85,17 +80,15 @@
   },
   "premium": {
     "title": "{{app}} Plus",
-    "subtitle": "小さなインディーアプリを応援して、広告なしで料理を。",
+    "subtitle": "小さな個人開発アプリを応援して、広告なしで授業を。",
     "benefits": {
       "noAds": "広告なし",
-      "unlimitedSpins": "ルーレット無制限",
-      "support": "新しいレシピと言語を応援"
+      "support": "新しいツールと言語を応援"
     },
     "buy": "Plusにする",
     "restore": "購入を復元",
     "comingSoon": "Plusはストア公開後に利用できます。お待ちいただきありがとうございます！",
-    "active": "Plusメンバーです 💛",
-    "unlimited": "Plusならルーレット無制限"
+    "active": "Plusメンバーです 💛"
   },
   "body": {
     "title": "わたしのカロリー",
@@ -172,7 +165,7 @@
   "welcome": {
     "languageTitle": "{{app}}へようこそ",
     "languageHint": "指名、班分け、得点とタイマー。言語を選んでください。",
-    "remindersHint": "毎日のやさしいリマインダー",
+    "remindersHint": "授業の前にそっとお知らせ",
     "next": "次へ",
     "start": "はじめよう！"
   },

@@ -32,7 +32,7 @@ export default function PremiumScreen() {
           {t('premium.subtitle')}
         </Text>
       </View>
-      {(['noAds', 'unlimitedSpins', 'support'] as const).map((benefit, index) => (
+      {(['noAds', 'support'] as const).map((benefit, index) => (
         <Animated.View key={benefit} entering={FadeInDown.delay(150 + index * 120).springify()}>
           <View className="flex-row items-center gap-3 rounded-xl border border-border bg-card p-4">
             <Text className="text-2xl">{['🚫', '🎡', '💛'][index]}</Text>

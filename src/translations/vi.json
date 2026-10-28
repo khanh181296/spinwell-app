@@ -35,18 +35,13 @@
       "light": "Sáng",
       "dark": "Tối"
     },
-    "reminders": "Nhắc giờ ăn",
-    "remindersHint": "Nhắc nhẹ lúc 10:30 và 16:30",
+    "reminders": "Nhắc trước giờ lên lớp",
+    "remindersHint": "Nhắc nhẹ lúc 7:30 mỗi sáng",
     "remindersDenied": "Thông báo đang tắt. Hãy bật lại trong cài đặt điện thoại.",
     "privacy": "Quyền riêng tư quảng cáo",
-    "disclaimer": "Công thức mang tính tham khảo khi nấu ở nhà. Lưu ý dị ứng và nấu chín kỹ thịt, trứng.",
-    "units": "Đơn vị đo",
-    "unitsMetric": "Hệ mét (g, ml)",
-    "unitsUs": "Kiểu Mỹ (oz, cup)",
     "premium": "{{app}} Plus",
-    "body": "Calo của tôi",
     "music": "Nhạc nền",
-    "musicHint": "Giai điệu riêng cho món mỗi nước",
+    "musicHint": "Giai điệu vui cho lớp học và lúc tập trung",
     "effects": "Hiệu ứng âm thanh",
     "licenses": "Giấy phép mã nguồn mở",
     "licensesHint": "App được xây dựng nhờ các thư viện và tài nguyên dưới đây. Cảm ơn các tác giả.",
@@ -54,11 +49,11 @@
     "terms": "Điều khoản sử dụng",
     "deleteData": "Xoá toàn bộ dữ liệu của tôi",
     "deleteDataConfirm": "Xoá toàn bộ dữ liệu?",
-    "deleteDataMessage": "Món yêu thích, lịch sử, thực đơn, danh sách, thông tin calo và cài đặt trên máy này sẽ bị xoá và không khôi phục được."
+    "deleteDataMessage": "Lớp, điểm, vòng quay, lịch sử và cài đặt trên máy này sẽ bị xoá và không khôi phục được."
   },
   "reminders": {
     "title": "{{app}} ✨",
-    "body": "Đến giờ rồi nè. Chạm để mở app."
+    "body": "Sẵn sàng cho lớp hôm nay chưa? Chạm để mở {{app}}."
   },
   "validation": {
     "required": "Không được để trống"
@@ -86,17 +81,15 @@
   },
   "premium": {
     "title": "{{app}} Plus",
-    "subtitle": "Ủng hộ app nhỏ độc lập và nấu ăn không bị làm phiền.",
+    "subtitle": "Ủng hộ app nhỏ độc lập và dạy học không bị quảng cáo làm phiền.",
     "benefits": {
       "noAds": "Không quảng cáo",
-      "unlimitedSpins": "Quay không giới hạn",
-      "support": "Ủng hộ thêm món và ngôn ngữ mới"
+      "support": "Ủng hộ thêm công cụ và ngôn ngữ mới"
     },
     "buy": "Nâng cấp Plus",
     "restore": "Khôi phục giao dịch",
     "comingSoon": "Gói Plus sẽ mở khi app lên store. Cảm ơn bạn đã chờ!",
-    "active": "Bạn đang dùng Plus 💛",
-    "unlimited": "Quay không giới hạn với Plus"
+    "active": "Bạn đang dùng Plus 💛"
   },
   "body": {
     "title": "Calo của tôi",
@@ -173,7 +166,7 @@
   "welcome": {
     "languageTitle": "Chào mừng tới {{app}}",
     "languageHint": "Gọi tên, chia nhóm, tính điểm và bấm giờ. Chọn ngôn ngữ của bạn.",
-    "remindersHint": "Nhắc nhẹ mỗi ngày",
+    "remindersHint": "Nhắc nhẹ trước giờ lên lớp",
     "next": "Tiếp tục",
     "start": "Bắt đầu thôi!"
   },

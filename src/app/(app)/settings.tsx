@@ -25,9 +25,6 @@ export default function SettingsScreen() {
         <PrivacyItem />
       </Card>
       <AboutSection />
-      <Text variant="caption" tone="muted" className="px-2 text-center">
-        {t('settings.disclaimer')}
-      </Text>
     </Screen>
   )
 }

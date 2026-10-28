@@ -1,17 +1,15 @@
 import { router } from 'expo-router'
-import { Crown, Music, Scale, Volume2 } from 'lucide-react-native'
+import { Crown, Music, Volume2 } from 'lucide-react-native'
 import { useTranslation } from 'react-i18next'
 import { View } from 'react-native'
 
-import { Card, Divider, Icon, ListItem, SegmentedControl, Switch, Text } from '@/components/ui'
+import { Card, Divider, Icon, ListItem, Switch, Text } from '@/components/ui'
 import { usePremium } from '@/features/premium'
 import { useSoundPrefs } from '@/lib/sound'
-import { type UnitSystem, useDisplayPrefs } from '@/lib/units'
 
-/** Settings every Wellbits app shares: Plus, body profile, sound and units */
+/** Settings every Wellbits app shares: Plus and sound */
 export function GeneralSection() {
   const { t } = useTranslation()
-  const unitSystem = useDisplayPrefs((state) => state.unitSystem)
   const plus = usePremium((state) => state.plus)
   const music = useSoundPrefs((state) => state.music)
   const effects = useSoundPrefs((state) => state.effects)
@@ -51,22 +49,6 @@ export function GeneralSection() {
             accessibilityLabel={t('settings.effects')}
           />
         </View>
-      </Card>
-      <Card className="gap-3 p-4">
-        <View className="flex-row items-center gap-3">
-          <Icon as={Scale} size={20} color="muted-foreground" />
-          <Text variant="label" tone="muted">
-            {t('settings.units')}
-          </Text>
-        </View>
-        <SegmentedControl<UnitSystem>
-          options={[
-            { value: 'metric', label: t('settings.unitsMetric') },
-            { value: 'us', label: t('settings.unitsUs') },
-          ]}
-          value={unitSystem}
-          onChange={(value) => useDisplayPrefs.getState().setUnitSystem(value)}
-        />
       </Card>
     </>
   )
