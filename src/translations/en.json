@@ -49,7 +49,8 @@
     "terms": "Terms of use",
     "deleteData": "Delete all my data",
     "deleteDataConfirm": "Delete all your data?",
-    "deleteDataMessage": "Your classes, scores, wheels, history and settings on this phone will be deleted and can't be restored."
+    "deleteDataMessage": "Your classes, scores, wheels, history and settings on this phone will be deleted and can't be restored.",
+    "about": "About"
   },
   "reminders": {
     "title": "{{app}} ✨",
@@ -319,5 +320,9 @@
     "deleteBody": "“{{name}}” and its names will be removed.",
     "members_one": "{{count}} person",
     "members_other": "{{count}} people"
+  },
+  "about": {
+    "version": "Version {{version}}",
+    "madeBy": "Made with 💛 by Wellbits Studio"
   }
 }

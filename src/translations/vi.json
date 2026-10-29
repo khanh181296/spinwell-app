@@ -49,7 +49,8 @@
     "terms": "Điều khoản sử dụng",
     "deleteData": "Xoá toàn bộ dữ liệu của tôi",
     "deleteDataConfirm": "Xoá toàn bộ dữ liệu?",
-    "deleteDataMessage": "Lớp, điểm, vòng quay, lịch sử và cài đặt trên máy này sẽ bị xoá và không khôi phục được."
+    "deleteDataMessage": "Lớp, điểm, vòng quay, lịch sử và cài đặt trên máy này sẽ bị xoá và không khôi phục được.",
+    "about": "Giới thiệu"
   },
   "reminders": {
     "title": "{{app}} ✨",
@@ -319,5 +320,9 @@
     "deleteBody": "“{{name}}” và danh sách tên sẽ bị xoá.",
     "members_one": "{{count}} người",
     "members_other": "{{count}} người"
+  },
+  "about": {
+    "version": "Phiên bản {{version}}",
+    "madeBy": "Được làm với 💛 bởi Wellbits Studio"
   }
 }
