@@ -145,14 +145,14 @@ function Countdown() {
 
   useEffect(() => {
     if (endAt === null) return
+    let lastSecond = Math.ceil((endAt - Date.now()) / 1000)
     const id = setInterval(() => {
       const remaining = endAt - Date.now()
-      setLeft((previous) => {
-        const next = Math.max(0, remaining)
-        const second = Math.ceil(next / 1000)
-        if (second > 0 && second <= 5 && second !== Math.ceil(previous / 1000)) playEffect('tick')
-        return next
-      })
+      const second = Math.ceil(Math.max(0, remaining) / 1000)
+      // Sounds stay out of the state updater, which React may run twice
+      if (second > 0 && second <= 5 && second !== lastSecond) playEffect('tick')
+      lastSecond = second
+      setLeft(Math.max(0, remaining))
       if (remaining <= 0) {
         setEndAt(null)
         playEffect('fanfare')
