@@ -76,7 +76,7 @@ export default function CallScreen() {
       setBurst((value) => value + 1)
       scale.value = withSequence(withTiming(1.25, { duration: 140 }), withSpring(1, { damping: 8 }))
       void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success)
-      playEffect('win')
+      playEffect('schoolbell')
       if (noRepeat) useClassStore.getState().markCalled(active.id, winner)
       analytics.track({ name: 'name_called', students: active.students.length, noRepeat })
       maybeShowInterstitial()
@@ -89,17 +89,18 @@ export default function CallScreen() {
       <Text variant="h1">{t('classroom.callTitle')}</Text>
       <ClassPicker disabled={rolling} />
 
-      <View className="min-h-64 items-center justify-center gap-3 overflow-hidden rounded-3xl bg-primary p-6">
-        <View className="absolute -right-10 -top-12 size-40 rounded-full bg-white/10" />
-        <View className="absolute -bottom-14 -left-8 size-36 rounded-full bg-white/10" />
-        <View className="absolute bottom-6 right-8 size-6 rounded-full bg-white/15" />
+      <View className="min-h-64 items-center justify-center gap-3 overflow-hidden rounded-3xl border-8 border-wood bg-board p-6">
+        <View className="absolute -right-10 -top-12 size-40 rounded-full bg-white/5" />
+        <View className="absolute -bottom-14 -left-8 size-36 rounded-full bg-white/5" />
+        <View className="absolute bottom-3 left-6 h-1.5 w-12 -rotate-3 rounded-full bg-chalk/70" />
+        <View className="absolute bottom-3 left-20 h-1.5 w-7 rotate-2 rounded-full bg-crayon-yellow/80" />
         {burst > 0 && <Confetti burstKey={String(burst)} emojis={['🎉', '✨', '⭐', '🙌']} />}
-        <View className="size-16 items-center justify-center rounded-full border-4 border-white/40 bg-white/20">
-          <Text className="font-nunito-black text-3xl leading-10 text-primary-foreground">
+        <View className="size-16 items-center justify-center rounded-full border-4 border-dashed border-chalk/50 bg-white/10">
+          <Text className="font-nunito-black text-3xl leading-10 text-chalk">
             {shown ? shown.charAt(0).toLocaleUpperCase() : '🙋'}
           </Text>
         </View>
-        <Text className="text-primary-foreground opacity-90">
+        <Text className="text-chalk/80">
           {shown
             ? rolling
               ? t('classroom.rolling')
@@ -108,7 +109,7 @@ export default function CallScreen() {
         </Text>
         <Animated.View style={nameStyle}>
           <Text
-            className="text-center font-nunito-black text-5xl leading-[60px] text-primary-foreground"
+            className="text-center font-nunito-black text-5xl leading-[60px] text-chalk"
             numberOfLines={2}
             adjustsFontSizeToFit
           >

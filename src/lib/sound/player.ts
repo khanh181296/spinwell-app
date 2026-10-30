@@ -18,6 +18,8 @@ const EFFECT_VOLUME: Record<SoundEffect, number> = {
   drumroll: 0.6,
   tick: 0.5,
   fanfare: 0.8,
+  chalk: 0.45,
+  schoolbell: 0.6,
 }
 
 let ready = false

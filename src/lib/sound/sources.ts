@@ -16,6 +16,8 @@ export const EFFECTS = {
   drumroll: require('../../../assets/sounds/drumroll.m4a'),
   tick: require('../../../assets/sounds/tick.m4a'),
   fanfare: require('../../../assets/sounds/fanfare.m4a'),
+  chalk: require('../../../assets/sounds/chalk.m4a'),
+  schoolbell: require('../../../assets/sounds/schoolbell.m4a'),
 } as const
 
 export type MusicTrack = keyof typeof MUSIC
